@@ -46,8 +46,4 @@ Next.js, JavaScript, Supabase, PostgreSQL e Vercel.
 
 O Cálculo PA utiliza o **mesmo projeto Supabase do Líder Metas**, permitindo compartilhar cadastros e estruturas de apoio sem misturar as regras específicas do PA.
 
-## Versão documentada
-
-**v1.0.0**
-
 Desenvolvido por [@camila-ubt](https://github.com/camila-ubt).
