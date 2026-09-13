@@ -9,7 +9,7 @@ Centralizar os lançamentos de vendas e peças, calcular automaticamente o PA e 
 ## Principais recursos
 
 - login individual por vendedora;
-- cadastro com nome, e-mail e número de vendedora no Athos;
+- cadastro com primeiro nome, e-mail e número de vendedora no Athos;
 - lançamento diário por uma ou mais lojas;
 - registro de dias trabalhados, não trabalhados e férias;
 - cálculo automático do PA do dia e do mês;
