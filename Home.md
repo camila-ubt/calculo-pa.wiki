@@ -17,7 +17,7 @@ Consulte [Uso pela vendedora](Uso-da-Vendedora) para acessar a conta e registrar
 ## Versão publicada
 
 <!-- versao-estavel:inicio -->
-**Última versão estável: [v1.4.0](https://github.com/camila-ubt/calculo-pa/releases/tag/v1.4.0)**
+**Última versão estável: [v1.4.1](https://github.com/camila-ubt/calculo-pa/releases/tag/v1.4.1)**
 <!-- versao-estavel:fim -->
 
 Desenvolvido por [@camila-ubt](https://github.com/camila-ubt).
